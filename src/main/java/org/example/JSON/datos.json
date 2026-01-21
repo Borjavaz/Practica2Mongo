@@ -1,0 +1,39 @@
+{
+  "presidentes": [
+    {
+      "nome": "Pedro Sánchez",
+      "idade": 49,
+      "partido": "PSOE"
+    },
+    {
+      "nome": "Emmanuel Macron",
+      "idade": 44,
+      "partido": "En Marche!"
+    },
+    {
+      "nome": "Olaf Scholz",
+      "idade": 63,
+      "partido": "SPD"
+    }
+  ],
+  "paises": [
+    {
+      "nome": "España",
+      "organizacion": "Monarquía Parlamentaria",
+      "partidos": ["PSOE", "PP", "Podemos", "Vox"],
+      "id_presidente": "1"
+    },
+    {
+      "nome": "Francia",
+      "organizacion": "República Democrática",
+      "partidos": ["En Marche!", "Los Republicanos", "Socialistas"],
+      "id_presidente": "2"
+    },
+    {
+      "nome": "Alemania",
+      "organizacion": "República Federal",
+      "partidos": ["SPD", "CDU", "Verdes", "FDP"],
+      "id_presidente": "3"
+    }
+  ]
+}
