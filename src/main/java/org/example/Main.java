@@ -1,6 +1,6 @@
 package org.example;
 
-import org.example.util.JsonImporter;
+import org.example.service.JsonImporter;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
